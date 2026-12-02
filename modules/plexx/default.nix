@@ -192,9 +192,9 @@ in {
         dependsOn = [ "vpn" "radarr" "sonarr" ];
       };
 
-      # https://hub.docker.com/r/jorenn92/maintainerr
+      # https://github.com/Maintainerr/Maintainerr/pkgs/container/maintainerr
       "maintainerr" = {
-        image = "ghcr.io/jorenn92/maintainerr:latest";
+        image = "ghcr.io/maintainerr/maintainerr:latest";
         extraOptions = [ "--network=container:vpn" ];
         volumes = [ 
           "/etc/plexx/maintainerr:/opt/data" 
